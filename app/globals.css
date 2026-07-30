@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --font-playfair: 'Playfair Display'; --font-inter: 'Inter'; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #F7F4EE; color: #243f37; font-family: var(--font-inter), sans-serif; }
+::selection { background: #A8B89A; color: #17372e; }
+.container-page { @apply mx-auto max-w-6xl px-5 sm:px-8; }
+.eyebrow { @apply text-xs font-semibold uppercase tracking-[.18em] text-bark; }
+.display { @apply font-display tracking-[-.035em]; }
+.leaf { position:absolute; opacity:.38; animation: float 8s ease-in-out infinite; }
+.leaf:nth-child(2) { animation-delay:-3s; animation-duration:10s; }
+.leaf:nth-child(3) { animation-delay:-6s; animation-duration:9s; }
+@keyframes float { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(8deg); } }
+input, textarea, select { @apply w-full rounded-xl border border-forest/20 bg-white/70 px-4 py-3 text-sm outline-none transition placeholder:text-forest/40 focus:border-forest focus:ring-2 focus:ring-sage/40; }
+label { @apply mb-2 block text-sm font-semibold text-forest; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2; }
+.btn-primary { @apply btn bg-forest text-cream hover:bg-[#244b40]; }
+.btn-secondary { @apply btn border border-forest/25 bg-transparent text-forest hover:bg-white/70; }
